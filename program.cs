@@ -8,7 +8,7 @@ namespace projektfeladat
 {
     internal class Program
     {
-        static void Main(string[] args)ű
+        static void Main(string[] args)
         {
             
         }
