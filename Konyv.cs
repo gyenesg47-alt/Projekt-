@@ -7,7 +7,7 @@ using System.IO;
 
 namespace projektfeladat
 {
-    internal class Class
+    internal class Konyv
     {
         public int id;
         public string cim;
