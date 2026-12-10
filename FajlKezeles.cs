@@ -74,7 +74,7 @@ namespace projektfeladat
 
 
 
-        public void Mentes()
+        public static void Mentes(List<Konyv> konyvek)
         {
             using (StreamWriter iro = new StreamWriter("konyvtar.txt"))
             {
@@ -100,7 +100,7 @@ namespace projektfeladat
         }
 
 
-        public void Betoltes()
+        public static void Betoltes(Konyvtar konyvtar)
         {
             string fajl = "konyvtar.txt";
 
