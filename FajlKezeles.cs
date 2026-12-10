@@ -60,10 +60,10 @@ namespace projektfeladat
         }
 
 
-        public void SzabadListaz()
+        public void SzabadListaz(Konyvtar tar)
         {
             // LINQ - csak az elerheto konyveket valasztjuk ki
-            var szabad = konyvek
+            var szabad = tar.konyvek
                 .Where(k => k.kolcsonozve == false);
 
             foreach (Konyv konyv in szabad)
@@ -132,7 +132,7 @@ namespace projektfeladat
 
                     ujKonyv.kolcsonozve = kolcsonozve;
 
-                    konyvtarkonyvek.Add(ujKonyv);
+                    konyvtar.konyvek.Add(ujKonyv);
                 }
 
                 Console.WriteLine("Konyvek sikeresen betoltve!");
