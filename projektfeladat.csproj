@@ -48,12 +48,12 @@
     <Compile Include="Konyv.cs" />
     <Compile Include="Konyvtar.cs" />
     <Compile Include="NyomtatottKonyv.cs" />
-    <Compile Include="Class.cs" />
+    
     <Compile Include="Program.cs" />
-    <Compile Include="Properties\AssemblyInfo.cs" />
+    
   </ItemGroup>
   <ItemGroup>
-    <None Include="App.config" />
+    
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
