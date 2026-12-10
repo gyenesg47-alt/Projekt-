@@ -12,7 +12,7 @@ namespace projektfeladat
         {
             Konyvtar konyvtar = new Konyvtar();
             Kereses kereses = new Kereses();
-
+            FajlKezeles fajl = new FajlKezeles();
             //Konyvtar adatainak betoltese
             FajlKezeles.Betoltes(konyvtar);
 
@@ -87,7 +87,7 @@ namespace projektfeladat
                     Console.Write("Konyv ID: ");
                     int id = Convert.ToInt32(Console.ReadLine());
 
-                    konyvtar.Kolcsonoz(id);
+                    fajl.Kolcsonoz(id, konyvtar);
                 }
 
                 // Konyv visszavetele
@@ -98,7 +98,7 @@ namespace projektfeladat
                     Console.Write("Konyv ID: ");
                     int id = Convert.ToInt32(Console.ReadLine());
 
-                    konyvtar.Visszavesz(id);
+                    fajl.Visszavesz(id, konyvtar);
                 }
 
                 // Konyv torlese
