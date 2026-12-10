@@ -11,14 +11,14 @@ namespace projektfeladat
     {
         public void Kolcsonoz(int id, Konyvtar tar)
         {
-            Konyv konyv = konyvek.FirstOrDefault(k => k.id == id);
+            Konyv konyv = tar.konyvek.FirstOrDefault(k => k.id == id);
 
             if (konyv != null)
             {
                 if (konyv.kolcsonozve == false)
                 {
                     konyv.kolcsonozve = true;
-                    Mentes();
+                    Mentes(tar.konyvek);
 
                     Console.WriteLine("Sikeres kolcsonzes!");
                 }
@@ -35,16 +35,16 @@ namespace projektfeladat
 
 
 
-        public void Visszavesz(int id)
+        public void Visszavesz(int id, Konyvtar tar)
         {
-            Konyv konyv = konyvek.FirstOrDefault(k => k.id == id);
+            Konyv konyv = tar.konyvek.FirstOrDefault(k => k.id == id);
 
             if (konyv != null)
             {
                 if (konyv.kolcsonozve == true)
                 {
                     konyv.kolcsonozve = false;
-                    Mentes();
+                    Mentes(tar.konyvek);
 
                     Console.WriteLine("Konyv visszaveve!");
                 }
