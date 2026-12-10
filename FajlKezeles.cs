@@ -9,7 +9,7 @@ namespace projektfeladat
 {
     internal class FajlKezeles
     {
-        public void Kolcsonoz(int id)
+        public void Kolcsonoz(int id, Konyvtar tar)
         {
             Konyv konyv = konyvek.FirstOrDefault(k => k.id == id);
 
