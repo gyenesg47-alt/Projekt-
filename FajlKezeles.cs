@@ -104,7 +104,7 @@ namespace projektfeladat
         {
             string fajl = "konyvtar.txt";
 
-            konyvek.Clear();
+            konyvtar.konyvek.Clear();
 
             if (File.Exists(fajl))
             {
@@ -132,7 +132,7 @@ namespace projektfeladat
 
                     ujKonyv.kolcsonozve = kolcsonozve;
 
-                    konyvek.Add(ujKonyv);
+                    konyvtarkonyvek.Add(ujKonyv);
                 }
 
                 Console.WriteLine("Konyvek sikeresen betoltve!");
